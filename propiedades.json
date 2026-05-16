@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "tipo": "departamento",
+    "operacion": "venta",
+    "ubicacion": "Palermo, CABA",
+    "ambientes": 2,
+    "m2": 45,
+    "precio": 120000,
+    "moneda": "USD",
+    "amenities": [
+      "balcón"
+    ],
+    "descripcion": "Departamento luminoso con balcón en zona tranquila de Palermo.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1015/800/600",
+        "https://picsum.photos/id/1020/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1060/800/600"
+      ],
+      "baño": [],
+      "dormitorio": [
+        "https://picsum.photos/id/1044/800/600"
+      ],
+      "fachada": [
+        "https://picsum.photos/id/1036/800/600"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "tipo": "departamento",
+    "operacion": "alquiler",
+    "ubicacion": "Recoleta, CABA",
+    "ambientes": 1,
+    "m2": 32,
+    "precio": 350,
+    "moneda": "USD",
+    "amenities": [],
+    "descripcion": "Monoambiente amoblado en Recoleta.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1031/800/600"
+      ],
+      "cocina": [],
+      "baño": [
+        "https://picsum.photos/id/1047/800/600"
+      ],
+      "dormitorio": [],
+      "fachada": [
+        "https://picsum.photos/id/1035/800/600"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "tipo": "PH",
+    "operacion": "venta",
+    "ubicacion": "Caballito, CABA",
+    "ambientes": 3,
+    "m2": 75,
+    "precio": 145000,
+    "moneda": "USD",
+    "amenities": [
+      "terraza",
+      "parrilla"
+    ],
+    "descripcion": "PH reciclado con terraza y parrilla.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1003/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1019/800/600"
+      ],
+      "baño": [
+        "https://picsum.photos/id/1066/800/600"
+      ],
+      "dormitorio": [
+        "https://picsum.photos/id/1049/800/600"
+      ],
+      "terraza": [
+        "https://picsum.photos/id/1074/800/600"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "tipo": "casa",
+    "operacion": "venta",
+    "ubicacion": "Vicente López, GBA Norte",
+    "ambientes": 4,
+    "m2": 110,
+    "precio": 210000,
+    "moneda": "USD",
+    "amenities": [
+      "jardín",
+      "cochera"
+    ],
+    "descripcion": "Casa con jardín amplio y cochera para dos autos.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1011/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1018/800/600"
+      ],
+      "baño": [
+        "https://picsum.photos/id/1032/800/600"
+      ],
+      "dormitorio": [
+        "https://picsum.photos/id/1050/800/600"
+      ],
+      "jardin": [
+        "https://picsum.photos/id/1056/800/600"
+      ],
+      "cochera": []
+    }
+  },
+  {
+    "id": 5,
+    "tipo": "departamento",
+    "operacion": "alquiler",
+    "ubicacion": "Belgrano, CABA",
+    "ambientes": 2,
+    "m2": 50,
+    "precio": 250000,
+    "moneda": "ARS",
+    "amenities": [
+      "balcón",
+      "calefacción central"
+    ],
+    "descripcion": "2 ambientes cerca de Av. Cabildo.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1014/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1029/800/600"
+      ],
+      "baño": [],
+      "dormitorio": [
+        "https://picsum.photos/id/1030/800/600"
+      ],
+      "fachada": []
+    }
+  },
+  {
+    "id": 6,
+    "tipo": "departamento",
+    "operacion": "venta",
+    "ubicacion": "Almagro, CABA",
+    "ambientes": 3,
+    "m2": 70,
+    "precio": 135000,
+    "moneda": "USD",
+    "amenities": [
+      "balcón",
+      "baulera"
+    ],
+    "descripcion": "Departamento amplio con vista abierta.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1040/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1051/800/600"
+      ],
+      "baño": [
+        "https://picsum.photos/id/1061/800/600"
+      ],
+      "dormitorio": [],
+      "baulera": []
+    }
+  },
+  {
+    "id": 7,
+    "tipo": "PH",
+    "operacion": "alquiler",
+    "ubicacion": "San Telmo, CABA",
+    "ambientes": 2,
+    "m2": 55,
+    "precio": 300000,
+    "moneda": "ARS",
+    "amenities": [
+      "patio"
+    ],
+    "descripcion": "PH con patio interno en San Telmo.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1070/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1071/800/600"
+      ],
+      "baño": [],
+      "patio": [
+        "https://picsum.photos/id/1072/800/600"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "tipo": "casa",
+    "operacion": "alquiler",
+    "ubicacion": "Florida, GBA Norte",
+    "ambientes": 3,
+    "m2": 95,
+    "precio": 380000,
+    "moneda": "ARS",
+    "amenities": [
+      "jardín"
+    ],
+    "descripcion": "Casa luminosa con jardín.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1022/800/600"
+      ],
+      "cocina": [],
+      "baño": [
+        "https://picsum.photos/id/1054/800/600"
+      ],
+      "jardin": [
+        "https://picsum.photos/id/1025/800/600"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "tipo": "departamento",
+    "operacion": "venta",
+    "ubicacion": "Microcentro, CABA",
+    "ambientes": 1,
+    "m2": 30,
+    "precio": 90000,
+    "moneda": "USD",
+    "amenities": [],
+    "descripcion": "Monoambiente en edificio moderno.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1033/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1034/800/600"
+      ],
+      "baño": [
+        "https://picsum.photos/id/1041/800/600"
+      ],
+      "dormitorio": []
+    }
+  },
+  {
+    "id": 10,
+    "tipo": "casa",
+    "operacion": "venta",
+    "ubicacion": "Haedo, GBA Oeste",
+    "ambientes": 4,
+    "m2": 115,
+    "precio": 175000,
+    "moneda": "USD",
+    "amenities": [
+      "jardín",
+      "parrilla",
+      "pileta"
+    ],
+    "descripcion": "Casa lista para mudarse con pileta.",
+    "fotos": {
+      "living": [
+        "https://picsum.photos/id/1067/800/600"
+      ],
+      "cocina": [
+        "https://picsum.photos/id/1026/800/600"
+      ],
+      "baño": [
+        "https://picsum.photos/id/1027/800/600"
+      ],
+      "parrilla": [
+        "https://picsum.photos/id/1028/800/600"
+      ],
+      "pileta": [
+        "https://picsum.photos/id/1037/800/600"
+      ],
+      "jardin": [
+        "https://picsum.photos/id/1042/800/600"
+      ]
+    }
+  }
+]
